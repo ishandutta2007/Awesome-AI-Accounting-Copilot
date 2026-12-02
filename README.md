@@ -140,16 +140,15 @@ A curated list of the best open-source AI accounting copilots, AI-assisted ERP &
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI in accounting market is valued at **$9.3B–$10.87B in 2026** (up from $6.7B–$7.52B in 2025, ~39%–44% CAGR), within a broader accounting software market of ~$23.47B. The sector is **moderately concentrated** at the core—dominated by established ledger ecosystems (Intuit, Xero, Sage, Microsoft)—while the **innovation layer is highly fragmented** with specialized AI startups targeting point solutions like AP automation and month-end close.
 
-* [Xero JAX (Just Ask Xero)](https://xero.com) - AI-powered business companion and copilot inside Xero enabling users to generate quotes, send invoices, track cash flow, and query financial data via web, WhatsApp, and email.
-
-* [Intuit Assist (QuickBooks AI)](https://intuit.com) - Generative AI financial assistant built into QuickBooks Online offering automated categorization, cash flow insights, invoice reminders, and tax prep guidance.
-
-* [Sage Copilot](https://sage.com) - Generative AI assistant embedded across Sage Intacct and Sage Accounting that automates invoicing, cash flow forecasting, variance analysis, and close tasks.
-
-* [Microsoft Copilot for Finance](https://microsoft.com) - Role-based AI copilot embedded in Excel, Outlook, and Dynamics 365 to streamline variance analysis, data reconciliation, and AR collections.
-
-* [Vic.ai](https://vic.ai) - Autonomous AI accounting and accounts payable platform specializing in touchless invoice processing, GL coding predictions, and PO matching.
-
-* [Numeric](https://numeric.io) - AI-powered month-end close and accounting automation platform offering automated flux analysis, account reconciliations, and technical accounting research.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Copilot for Finance](https://microsoft.com) | Role-based AI copilot embedded in Excel, Outlook, and Dynamics 365 to streamline variance analysis, data reconciliation, and AR collections. | $30/user/mo (M365 Copilot add-on, billed annually; requires M365 base license) | No standalone free tier or public free trial (enterprise evaluation via Microsoft CSPs) | Trillion-dollar+ market cap (NASDAQ: MSFT) |
+| [Intuit Assist (QuickBooks AI)](https://intuit.com) | Generative AI financial assistant built into QuickBooks Online offering automated categorization, cash flow insights, invoice reminders, and tax prep guidance. | $20–$38/mo (Solopreneur / Simple Start) | 30-day free trial across core plans (full access); QuickBooks Free tier in select regions with monthly caps | $21.45B annual revenue (FY26, NASDAQ: INTU) |
+| [Sage Copilot](https://sage.com) | Generative AI assistant embedded across Sage Intacct and Sage Accounting that automates invoicing, cash flow forecasting, variance analysis, and close tasks. | £7–£20/mo (Sage Sole Trader / Start, excl. VAT) | 30-day (1-month) free trial on core cloud accounting plans | £2.783B (~$3.5B) annual revenue (FY26, LSE: SGE) |
+| [Xero JAX (Just Ask Xero)](https://xero.com) | AI-powered business companion and copilot inside Xero enabling users to generate quotes, send invoices, track cash flow, and query financial data via web, WhatsApp, and email. | $29/mo (Starter plan, US) | 30-day free trial with full access to core features (no credit card required) | A$13B–$13.5B market cap; NZ$3.77B–NZ$3.83B (~$2.2B) proj. FY27 revenue (ASX: XRO) |
+| [Vic.ai](https://vic.ai) | Autonomous AI accounting and accounts payable platform specializing in touchless invoice processing, GL coding predictions, and PO matching. | Custom enterprise pricing (based on invoice volume & company size) | No free tier or self-serve free trial (personalized demo only) | $220M+ est. valuation ($15M–$32.5M ARR; $115M raised) |
+| [Numeric](https://numeric.io) | AI-powered month-end close and accounting automation platform offering automated flux analysis, account reconciliations, and technical accounting research. | $30/user/mo (Essentials plan; advanced tiers quote-based) | No public free tier or free trial (sales-led demo & scoped onboarding) | $8M+ est. ARR ($89M total funding; $51M Series B) |
